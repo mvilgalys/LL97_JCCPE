@@ -1,0 +1,2 @@
+# LL97_JCCPE
+Building-level model estimating compliance with Local Law 97, to accompany the paper "Affordability and equity in New York City’s building performance standard" (2026).  The code for this analysis is divided into stages within the Code folder. The first three prepare a dataset for analysis, the fourth conducts the simulation exercise to find buildings' decisions, and the fifth outputs formatted data summaries and visuals.
