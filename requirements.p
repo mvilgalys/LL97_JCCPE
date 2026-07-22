@@ -1,0 +1,17 @@
+ipykernel
+jupyter
+pandas 
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+geopandas
+numpy_financial
+statsmodels
+requests
+pyarrow
+openpyxl
+plotnine
+plotly
+kaleido==0.*
